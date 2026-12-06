@@ -1,0 +1,49 @@
+{
+  "source": "https://ppfstack.com/guides/aliphatic-tpu-ppf-spec-comparison/",
+  "standard_roll_dimensions": "1.52 m x 15 m (60 in x 50 ft)",
+  "standard_export_pallet_moq_rolls": 60,
+  "turnkey_launch_price_usd": 24800,
+  "lead_time_days": "30-45",
+  "substrate_class": "100% Aliphatic TPU (zero aromatic TPU or PVC/TPH)",
+  "tiers": [
+    {
+      "tier": "Entry Commercial",
+      "resin_benchmark": "Wanhua Aliphatic TPU",
+      "thickness_mil": "7.5",
+      "thickness_um": 190,
+      "gloss_60deg_gu": ">= 93",
+      "quv_3000h_delta_e": "< 1.8",
+      "elongation_pct": ">= 280",
+      "psa_adhesive": "Repositionable low-initial-tack acrylic PSA",
+      "topcoat": "Heat-activated self-healing (60C)",
+      "warranty_years": "5-7",
+      "best_for": "High-turnover commercial & fleet protection lines"
+    },
+    {
+      "tier": "Pro Flagship",
+      "resin_benchmark": "Covestro / BASF Aliphatic TPU",
+      "thickness_mil": "8.0-8.5",
+      "thickness_um": "203-215",
+      "gloss_60deg_gu": ">= 95",
+      "quv_3000h_delta_e": "< 1.2",
+      "elongation_pct": ">= 340",
+      "psa_adhesive": "Ashland / Henkel-grade low-initial-tack PSA (peel > 12 N/25mm)",
+      "topcoat": "Fast heat self-healing + hydrophobic stain barrier",
+      "warranty_years": "7-10",
+      "best_for": "Core detailing studio house brand (best balance of stretch, clarity & 60%+ margin)"
+    },
+    {
+      "tier": "Ultra Luxury / High-UV",
+      "resin_benchmark": "Lubrizol ESTANE Aliphatic TPU",
+      "thickness_mil": "8.5-10.0",
+      "thickness_um": "215-254",
+      "gloss_60deg_gu": ">= 97",
+      "quv_3000h_delta_e": "< 0.8",
+      "elongation_pct": ">= 380",
+      "psa_adhesive": "Ashland-grade ultra-clear repositionable PSA, zero lift lines",
+      "topcoat": "Instant warm-water self-healing + extreme UV / chemical shield",
+      "warranty_years": "10",
+      "best_for": "Exotics, supercars, and extreme UV regions (GCC / Arizona / Australia)"
+    }
+  ]
+}
